@@ -10,36 +10,44 @@ Plugin do Claude Code (`pp`) que move as tarefas do [Pousech](https://github.com
 - `jq` instalado (`brew install jq`)
 - A coluna **Especificado** no [quadro](https://github.com/users/Sutil/projects/6), entre "Esperando Respostas" e "Planejado". Crie pela tela do projeto.
 
-Os caminhos abaixo supõem os dois repositórios em `~/projects/neos/`. Ajuste se for diferente.
+### Pelo GitHub
 
-### Para testar (só nesta sessão)
+O repositório é privado: a sua chave SSH (ou credencial do git) precisa ter acesso a `Sutil/PPlanner`.
 
-```bash
-cd ~/projects/neos/pousech
-claude --plugin-dir ~/projects/neos/PPlanner
-```
-
-Lê direto da pasta do PPlanner e não instala nada. Depois de editar o plugin, rode `/reload-plugins` ou abra uma sessão nova.
-
-### Para deixar instalado
+De dentro do checkout do `pousech`:
 
 ```bash
-cd ~/projects/neos/pousech
-claude plugin marketplace add ~/projects/neos/PPlanner
+claude plugin marketplace add Sutil/PPlanner
 claude plugin install pp@pplanner --scope local
 ```
 
 `--scope local` liga o plugin só para você e só no `pousech`, sem alterar arquivo versionado de lá.
 
-O plugin instalado é uma cópia. Depois de editar o PPlanner, reinstale:
+### Atualizar
+
+O plugin instalado é uma cópia da `main`. Depois de um push no PPlanner:
+
+```bash
+claude plugin marketplace update pplanner
+claude plugin update pp@pplanner --scope local
+```
+
+Depois, abra uma sessão nova.
+
+### Remover
 
 ```bash
 claude plugin uninstall pp@pplanner --scope local
-claude plugin marketplace update pplanner
-claude plugin install pp@pplanner --scope local
+claude plugin marketplace remove pplanner
 ```
 
-Para remover de vez: o `uninstall` acima e `claude plugin marketplace remove pplanner`.
+### Desenvolver o plugin
+
+Para testar uma mudança antes do push, carregue a pasta do clone só naquela sessão:
+
+```bash
+claude --plugin-dir /caminho/para/PPlanner
+```
 
 ### Conferir
 
