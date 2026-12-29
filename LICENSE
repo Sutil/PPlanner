@@ -1,24 +1,188 @@
-This is free and unencumbered software released into the public domain.
+LICENÇA DE SOFTWARE PROPRIETÁRIO — TODOS OS DIREITOS RESERVADOS
+PPlanner
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Copyright (c) 2025-2026 EDUARDO SUTIL DE OLIVEIRA - ME
+Nome fantasia: Néos Tecnologia
+CNPJ: 27.567.040/0001-76
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+================================================================================
+1. TITULARIDADE
+================================================================================
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+Todo o conteúdo deste repositório — código-fonte, código-objeto, scripts,
+migrações de banco de dados, esquemas, prompts, documentação, especificações,
+planos, textos, imagens, arquivos de configuração e qualquer outro material
+("o Software") — é de propriedade exclusiva de EDUARDO SUTIL DE OLIVEIRA - ME
+("a Titular"), protegido pela Lei nº 9.609/1998 (Lei do Software), pela Lei nº
+9.610/1998 (Lei de Direitos Autorais) e pelos tratados internacionais de que o
+Brasil é parte.
 
-For more information, please refer to <https://unlicense.org>
+O Software NÃO é software livre nem código aberto. Nenhum direito é concedido
+por omissão, por estimativa ou por mera disponibilização de acesso. A ausência
+de aviso de copyright em um arquivo específico não significa renúncia de
+direitos: esta licença alcança todo o repositório e cada um de seus arquivos.
+
+================================================================================
+2. INFORMAÇÃO CONFIDENCIAL
+================================================================================
+
+O Software constitui segredo de negócio e informação confidencial da Titular,
+nos termos do art. 195, incisos XI e XII, da Lei nº 9.279/1996. Isso inclui,
+sem limitação: arquitetura, modelo de dados, regras de negócio, prompts e
+instruções de IA, integrações, credenciais, chaves, endpoints, parâmetros de
+precificação e qualquer dado de clientes ou hóspedes.
+
+O acesso ao repositório é concedido caso a caso, nominalmente, e não transfere
+titularidade nem cria licença de uso.
+
+================================================================================
+3. CONDUTAS PROIBIDAS
+================================================================================
+
+Salvo autorização PRÉVIA, EXPRESSA e POR ESCRITO da Titular, é vedado a
+qualquer pessoa, física ou jurídica, com ou sem vínculo atual com a Titular:
+
+ a) criar fork, clone ou espelho do repositório, ou copiar, reproduzir, armazenar ou manter cópia do Software, total ou
+    parcial, fora dos ambientes autorizados pela Titular;
+ b) distribuir, publicar (inclusive em outro repositório ou marketplace de plugins), transmitir, ceder, sublicenciar, vender, alugar,
+    emprestar, doar ou de qualquer forma disponibilizar o Software a terceiros;
+ c) tornar público o Software ou trechos dele, inclusive em repositórios
+    públicos ou privados de terceiros, gists, fóruns, redes sociais, grupos de
+    mensagens, apresentações, portfólios ou materiais de divulgação;
+ d) enviar, submeter ou colar o Software, total ou parcialmente, em serviços
+    de terceiros não autorizados pela Titular, incluindo serviços de
+    inteligência artificial, de treinamento de modelos, de análise de código
+    ou de armazenamento em nuvem;
+ e) usar o Software, ou qualquer parte dele, para desenvolver, treinar,
+    derivar ou operar produto, serviço ou sistema próprio ou de terceiro,
+    concorrente ou não;
+ f) criar obras derivadas, portes, adaptações ou traduções do Software;
+ g) remover, alterar ou ocultar avisos de copyright, de titularidade ou de
+    confidencialidade;
+ h) realizar engenharia reversa, descompilar ou desmontar o Software, exceto
+    nos limites em que a lei expressamente o permita e não possa afastar;
+ i) usar o Software após o término do vínculo contratual, de emprego ou de
+    prestação de serviços com a Titular.
+
+================================================================================
+4. USO AUTORIZADO
+================================================================================
+
+A pessoa a quem a Titular concede acesso nominal pode usar o Software
+EXCLUSIVAMENTE para desenvolver, testar, manter e operar o próprio Software em
+benefício da Titular, nos ambientes por ela indicados, durante a vigência do
+respectivo contrato e enquanto o acesso não for revogado.
+
+Toda contribuição feita ao Software — commit, correção, funcionalidade,
+documentação ou qualquer outra criação — pertence à Titular desde a sua
+criação, nos termos do art. 4º da Lei nº 9.609/1998, sem direito a
+remuneração adicional além da já contratada.
+
+================================================================================
+5. OBRIGAÇÕES AO TÉRMINO DO ACESSO
+================================================================================
+
+Encerrado o vínculo ou revogado o acesso, por qualquer motivo, a pessoa deve,
+em até 5 (cinco) dias corridos:
+
+ a) cessar todo e qualquer uso do Software;
+ b) apagar, de forma definitiva, todas as cópias locais, clones, forks,
+    branches, backups, imagens de contêiner, dumps de banco e arquivos de
+    ambiente em sua posse ou controle;
+ c) confirmar por escrito à Titular, se solicitado, que o item (b) foi
+    cumprido.
+
+A obrigação de confidencialidade da Cláusula 2 sobrevive ao término do vínculo
+por prazo INDETERMINADO, enquanto a informação não se tornar pública por ato
+legítimo da Titular.
+
+================================================================================
+6. CONSEQUÊNCIAS DA VIOLAÇÃO
+================================================================================
+
+A violação de qualquer disposição desta licença sujeita o infrator,
+cumulativamente:
+
+ 6.1 — ESFERA CÍVEL. À indenização integral por perdas e danos, danos
+ emergentes, lucros cessantes e danos morais, apurados em liquidação, nos
+ termos dos arts. 186, 187 e 927 do Código Civil e dos arts. 102 a 104 da Lei
+ nº 9.610/1998. A Titular poderá, ainda, exigir a apreensão e a destruição das
+ cópias irregulares e a busca e apreensão de equipamentos, bem como pleitear
+ tutela de urgência para cessação imediata da conduta.
+
+ 6.2 — ESFERA PENAL. Às sanções do art. 12 da Lei nº 9.609/1998 (violação de
+ direito autoral de programa de computador: detenção de 6 meses a 2 anos ou
+ multa; reclusão de 1 a 4 anos e multa se houver reprodução para fins de
+ comércio), do art. 184 do Código Penal e do art. 195 da Lei nº 9.279/1996
+ (crime de concorrência desleal), sem prejuízo dos arts. 154-A e 325 do Código
+ Penal quando cabíveis.
+
+ 6.3 — RESPONSABILIDADE SOLIDÁRIA. Responde solidariamente quem receber,
+ hospedar, publicar ou de qualquer forma se beneficiar do Software obtido em
+ violação a esta licença, uma vez cientificado de sua origem.
+
+ 6.4 — CLÁUSULA PENAL. Quando a pessoa estiver vinculada à Titular por
+ contrato de trabalho, de prestação de serviços ou por termo de
+ confidencialidade que preveja multa, aplica-se a multa ali estipulada,
+ cumulativa com as perdas e danos que a excederem. Na ausência de instrumento
+ contratual específico, valem as consequências legais dos itens 6.1 a 6.3.
+
+ 6.5 — CUSTAS. O infrator arcará com as custas processuais, honorários
+ advocatícios contratuais e sucumbenciais e com os custos de perícia técnica
+ necessários à apuração da violação.
+
+ 6.6 — REVOGAÇÃO IMEDIATA. Qualquer violação revoga automaticamente, e de
+ pleno direito, toda e qualquer autorização de acesso ou uso, independentemente
+ de notificação.
+
+================================================================================
+7. AUSÊNCIA DE GARANTIA
+================================================================================
+
+O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE
+QUALQUER NATUREZA, EXPRESSA OU IMPLÍCITA. A TITULAR NÃO RESPONDE POR QUAISQUER
+DANOS DECORRENTES DO USO NÃO AUTORIZADO DO SOFTWARE.
+
+================================================================================
+8. SOFTWARE DE TERCEIROS
+================================================================================
+
+O Software é executado sobre ferramentas de terceiros, como Claude Code, `gh`
+e `jq`, distribuídas sob suas próprias licenças e termos. Esta licença não se
+aplica a elas, e elas não alteram o regime proprietário do Software.
+
+================================================================================
+9. FORO
+================================================================================
+
+Esta licença é regida pelas leis da República Federativa do Brasil. Fica eleito
+o foro da comarca do domicílio da Titular para dirimir quaisquer questões dela
+decorrentes, com renúncia a qualquer outro, por mais privilegiado que seja.
+
+================================================================================
+10. CONTATO PARA AUTORIZAÇÕES
+================================================================================
+
+Pedidos de autorização de uso, licenciamento ou qualquer dúvida sobre este
+instrumento devem ser dirigidos a:
+
+    EDUARDO SUTIL DE OLIVEIRA - ME (Néos Tecnologia)
+    CNPJ: 27.567.040/0001-76
+    E-mail: sutil.edu@gmail.com
+
+================================================================================
+ENGLISH SUMMARY (non-binding — the Portuguese text above prevails)
+================================================================================
+
+PROPRIETARY SOFTWARE — ALL RIGHTS RESERVED. This repository is the exclusive
+property of EDUARDO SUTIL DE OLIVEIRA - ME (trade name "Néos Tecnologia"),
+CNPJ 27.567.040/0001-76, Brazil. It is NOT open source. No license is granted
+by the mere fact of having access. Forking, copying, keeping copies, distributing, publishing, sharing,
+sublicensing, creating derivative works, or submitting any part of this code to
+third-party services (including AI/model-training services) without prior
+written permission from the owner is strictly prohibited, and so is any use
+after your contract with the owner ends. The code is confidential and
+constitutes a trade secret. Violations trigger civil liability for full damages
+and criminal liability under Brazilian Law 9.609/1998 (art. 12), Penal Code
+art. 184, and Law 9.279/1996 (art. 195). Upon termination of access, all local
+copies, clones, forks and backups must be permanently deleted within 5 days.

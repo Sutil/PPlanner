@@ -1,0 +1,7 @@
+{
+  "name": "pplanner",
+  "owner": { "name": "Eduardo Sutil" },
+  "plugins": [
+    { "name": "pp", "source": "./", "description": "Fluxo do quadro do Pousech." }
+  ]
+}
